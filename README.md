@@ -13,7 +13,7 @@ GEO(AI 검색 인덱싱: ChatGPT · Perplexity · Google AI Overviews · Bing Co
 
 ```
 gamgak-website/
-├── index.html               # 메인 페이지 (전체 콘텐츠 + JSON-LD 포함, 21개 프로젝트 상세 템플릿)
+├── index.html               # 메인 페이지 (전체 콘텐츠 + JSON-LD 포함, 대표 아카이브 21선 프로젝트 상세 템플릿)
 ├── style.css                # 디자인 시스템 (off-white #F7F7F2 · succulent #E3EBE3 · sage #4F7A69 · deep malachite #1B4D3E)
 ├── script.js                # 필터 · 프로젝트 상세 모달 · 모바일 메뉴 · 스크롤 리빌
 ├── robots.txt               # 검색 · AI 크롤러 허용 + Sitemap
@@ -77,7 +77,7 @@ grep -rl 'https://gamgak1111.github.io/gamgak-website/' . \
 |---|---|
 | 메타 태그 | title · description · keywords · author · robots(max-image-preview:large) · canonical · theme-color · geo |
 | OpenGraph / Twitter | og:title · description · image(1200×630) · url · type · locale · twitter:card |
-| **Schema.org JSON-LD** | ① `WebSite` ② `HomeAndConstructionBusiness` + `LocalBusiness` — `name: "감각디자인 (GAMGAK DESIGN)"`, **`legalName: "G.K디자인"`**, `alternateName: ["G.K디자인","GK디자인","감각디자인 인테리어", …]`, 주소(`중화산동2가 703-8` / `전주시 완산구` / `전북특별자치도` / `KR`), `telephone: +82-10-9869-1111`, `foundingDate: 2005`, `sameAs`(4개 채널), `areaServed`, `knowsAbout`, `hasOfferCatalog` ③ `ItemList`(21개 프로젝트) ④ **`FAQPage`**(8문항) ⑤ `BreadcrumbList` |
+| **Schema.org JSON-LD** | ① `WebSite` ② `HomeAndConstructionBusiness` + `LocalBusiness` — `name: "감각디자인 (GAMGAK DESIGN)"`, **`legalName: "G.K디자인"`**, `alternateName: ["G.K디자인","GK디자인","감각디자인 인테리어", …]`, 주소(`중화산동2가 703-8` / `전주시 완산구` / `전북특별자치도` / `KR`), `telephone: +82-10-9869-1111`, `foundingDate: 2005`, `sameAs`(4개 채널), `areaServed`, `knowsAbout`, `hasOfferCatalog` ③ `ItemList`(대표 아카이브 21선) ④ **`FAQPage`**(8문항) ⑤ `BreadcrumbList` |
 | 시맨틱 HTML | `header` · `nav` · `main` · `section` · `article` · `figure` · `address` · `footer`, H1 1개, H2/H3 계층, 이미지별 구체적 `alt` |
 | 크롤링 | `robots.txt`(GPTBot · OAI-SearchBot · PerplexityBot 등 허용), `sitemap.xml`(이미지 사이트맵 포함), `llms.txt` |
 | 성능 | 이미지 `width`/`height` 지정(CLS 방지), `loading="lazy"`·`decoding="async"`, 첫 화면 이미지 `fetchpriority="high"` + preload, 정적 CSS/JS |
@@ -95,6 +95,7 @@ grep -rl 'https://gamgak1111.github.io/gamgak-website/' . \
 - 브랜드명: **감각디자인 (GAMGAK DESIGN)**
 - **사업자 상호: G.K디자인** ← 사업자등록상 공식 상호 (푸터 · 문의 섹션 · JSON-LD `legalName` 에 반영)
 - 업력: **SINCE 2005** — 20년 넘는 병·의원 전문 인테리어 경험과 노하우
+- 누적 시공: **병·의원 100여 곳 이상** (치과·소아청소년과·한의원·피부과·내과·검진센터 등) — Hero 지표 `100+`와 대표 아카이브 21선 소개에 반영
 - 주소: **전북특별자치도 전주시 완산구 중화산동2가 703-8** (2026년 이전한 현 주소. 이전 주소는 사이트 어디에도 사용하지 않았습니다)
 - 시공 문의: **010-9869-1111**
 - 전문 분야: 치과 · 소아청소년과 · 한의원 · 피부과·비만클리닉 · 내과·종합검진센터 / 카페·상업 / 신축 사옥·오피스 / 아파트·전원주택·증축
@@ -117,7 +118,9 @@ grep -rl 'https://gamgak1111.github.io/gamgak-website/' . \
 
 ---
 
-## 7. 주요 프로젝트 (21곳)
+## 7. 대표 아카이브 21선 (병·의원 누적 시공 100여 곳 이상)
+
+2005년부터 지금까지 병·의원만 100여 곳 이상을 시공했습니다. 아래 21곳은 그중 사진이 정리된 대표 아카이브입니다.
 
 | # | 현장 | 분야 · 지역 | 핵심 |
 |---|---|---|---|

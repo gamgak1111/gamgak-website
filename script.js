@@ -53,7 +53,7 @@
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-filter') === filter));
     });
     if (countEl) {
-      countEl.innerHTML = '<strong>' + shown + '</strong> / ' + cards.length + ' 프로젝트';
+      countEl.innerHTML = cards.length + '선 중 <strong>' + shown + '</strong>곳 표시';
     }
   }
 
