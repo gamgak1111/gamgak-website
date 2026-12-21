@@ -14,7 +14,7 @@ GEO(AI 검색 인덱싱: ChatGPT · Perplexity · Google AI Overviews · Bing Co
 ```
 gamgak-website/
 ├── index.html               # 메인 페이지 (전체 콘텐츠 + JSON-LD 포함, 21개 프로젝트 상세 템플릿)
-├── style.css                # 디자인 시스템 (warm stone #F7F5F2 · charcoal #1E1E1E · gold #9A7B56)
+├── style.css                # 디자인 시스템 (off-white #F7F7F2 · succulent #E3EBE3 · sage #4F7A69 · deep malachite #1B4D3E)
 ├── script.js                # 필터 · 프로젝트 상세 모달 · 모바일 메뉴 · 스크롤 리빌
 ├── robots.txt               # 검색 · AI 크롤러 허용 + Sitemap
 ├── sitemap.xml              # 이미지 사이트맵 (Google image namespace 포함)

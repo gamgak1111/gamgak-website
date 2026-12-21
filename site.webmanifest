@@ -3,8 +3,8 @@
   "short_name": "감각디자인",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F7F5F2",
-  "theme_color": "#1E1E1E",
+  "background_color": "#F7F7F2",
+  "theme_color": "#1B4D3E",
   "lang": "ko",
   "icons": [
     {
